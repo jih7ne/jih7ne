@@ -25,6 +25,7 @@ Here you'll find a blend of enterprise architectures, data-driven projects, and 
 ![Allure](https://img.shields.io/badge/Allure%20Report-%23FF6A00.svg?style=for-the-badge)
 ![Maven](https://img.shields.io/badge/Maven-%23C71A36.svg?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![SCADE](https://img.shields.io/badge/SCADE-%23B45309.svg?style=for-the-badge)
+![Postman](https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
 
 ### Quality Standards & Models
 ![ISO 9001](https://img.shields.io/badge/ISO%209001-%231E3A8A.svg?style=for-the-badge)
