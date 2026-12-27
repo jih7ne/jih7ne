@@ -9,7 +9,7 @@ Here you'll find a blend of enterprise architectures, data-driven projects, and 
 ## Quick Stats & Top Languages
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=jih7ne&layout=compact&theme=tokyonight&hide_border=true&count_private=true" alt="Top Langs" />
+  <img src="./top-langs.svg" alt="Top Langs" />
 </p>
 
 ---
@@ -26,6 +26,7 @@ Here you'll find a blend of enterprise architectures, data-driven projects, and 
 ![Maven](https://img.shields.io/badge/Maven-%23C71A36.svg?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![SCADE](https://img.shields.io/badge/SCADE-%23B45309.svg?style=for-the-badge)
 ![Postman](https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
+![SquashTM](https://img.shields.io/badge/SquashTM-%23B91C1C.svg?style=for-the-badge)
 
 ### Quality Standards & Models
 ![ISO 9001](https://img.shields.io/badge/ISO%209001-%231E3A8A.svg?style=for-the-badge)
@@ -42,7 +43,8 @@ Here you'll find a blend of enterprise architectures, data-driven projects, and 
 ![Xray](https://img.shields.io/badge/Xray-%232E7D6B.svg?style=for-the-badge)
 ![Robot Framework](https://img.shields.io/badge/Robot%20Framework-%23000000.svg?style=for-the-badge&logo=robotframework&logoColor=white)
 ![Locust](https://img.shields.io/badge/Locust-%232E7D32.svg?style=for-the-badge&logo=locust&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+![k6](https://img.shields.io/badge/k6-%237D64FF.svg?style=for-the-badge&logo=k6&logoColor=white)
+![SoapUI](https://img.shields.io/badge/SoapUI-%232E8B3D.svg?style=for-the-badge)
 ![Testiny](https://img.shields.io/badge/Testiny-%234F46E5.svg?style=for-the-badge)
 ![Polarion](https://img.shields.io/badge/Polarion%20ALM-%23009999.svg?style=for-the-badge)
 ![EN 50716](https://img.shields.io/badge/EN%2050716-%231E3A8A.svg?style=for-the-badge)
@@ -76,11 +78,14 @@ Here you'll find a blend of enterprise architectures, data-driven projects, and 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326CE5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-%230078D4.svg?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ### Databases & Cloud Backend (BaaS)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%234169E1.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-%23CC2927.svg?style=for-the-badge)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-%23FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black)
 
